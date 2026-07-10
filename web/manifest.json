@@ -1,6 +1,6 @@
 {
-    "name": "home_work1",
-    "short_name": "home_work1",
+    "name": "ask_tarot",
+    "short_name": "ask_tarot",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

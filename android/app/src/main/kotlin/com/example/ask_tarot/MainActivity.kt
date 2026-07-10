@@ -1,4 +1,4 @@
-package com.example.home_work1
+package com.example.ask_tarot
 
 import io.flutter.embedding.android.FlutterActivity
 
